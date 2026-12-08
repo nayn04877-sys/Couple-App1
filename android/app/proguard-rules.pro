@@ -1,0 +1,4 @@
+-keepattributes Signature
+-keep class com.forgelab.couplefamily.data.remote.** { *; }
+-keepclassmembers class kotlinx.** { *; }
+-dontwarn kotlinx.**

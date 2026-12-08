@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">ForgeLab Couple &amp; Family</string>
+    <string name="permission_usage_rationale">ForgeLab shows your own screen-time summary only after you grant Usage Access in Android Settings. Nothing is collected without this consent.</string>
+    <string name="permission_location_rationale">Location is shared only when you enable it and choose a partner or family group. You can stop sharing at any time.</string>
+</resources>
